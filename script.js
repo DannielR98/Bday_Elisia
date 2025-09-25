@@ -78,7 +78,15 @@ function changeImage() {
             birthdayImages[i].src = "mummy.png";
 		} else if (birthdayImages[i].src.endsWith("mummy.png")) {
             birthdayImages[i].src = "man.jpg";
-        } else {
+        } else if (birthdayImages[i].src.endsWith("man.jpg")) {
+            birthdayImages[i].src = "black_cat.jpg";
+		} else if (birthdayImages[i].src.endsWith("black_cat.jpg")) {
+            birthdayImages[i].src = "black_animated.jpg";
+		} else if (birthdayImages[i].src.endsWith("black_animated.jpg")) {
+            birthdayImages[i].src = "black_hotpot.png";
+		} else if (birthdayImages[i].src.endsWith("black_hotpot.png")) {
+            birthdayImages[i].src = "hihi.png";
+        }else {
             birthdayImages[i].src = "zuko.jpg";
         }
     }
